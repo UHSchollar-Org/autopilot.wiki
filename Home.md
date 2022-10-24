@@ -2,9 +2,9 @@
 
 #### Equipo
 
-- Karlos Alejandro Alfonso Rodríguez (telegram: [@karlos_aar](https://t.me/karlos_aar), github: [@karlos_aar](https://github.com/karlosA99)) C - 311
+- Karlos Alejandro Alfonso Rodríguez (telegram: [@karlos_aar](https://t.me/karlos_aar), github: [karlosA99](https://github.com/karlosA99)) C - 311
   
-- Karel Camilo Manresa Leon (telegram: [@kar3lio](https://t.me/kar3lio), github: [@karlos_aar](https://github.com/Kar3lio)) C - 312
+- Karel Camilo Manresa Leon (telegram: [@kar3lio](https://t.me/kar3lio), github: [Kar3lio](https://github.com/Kar3lio)) C - 312
   
 
 ## Resumen
