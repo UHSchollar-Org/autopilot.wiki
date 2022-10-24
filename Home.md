@@ -2,9 +2,9 @@
 
 #### Equipo
 
-- Karlos Alejandro Alfonso Rodríguez ([@karlos_aar(https://t.me/karlos_aar)]) C - 311
+- Karlos Alejandro Alfonso Rodríguez ([@karlos_aar](https://t.me/karlos_aar)) C - 311
   
-- Karel Camilo Manresa Leon ([[@kar3lio](https://t.me/kar3lio)]) C - 312
+- Karel Camilo Manresa Leon ([@kar3lio](https://t.me/kar3lio)) C - 312
   
 
 ## Resumen
