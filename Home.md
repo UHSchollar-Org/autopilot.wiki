@@ -28,11 +28,8 @@ El mapa será modelado con un multigrafo dirigido, donde los nodos representará
     - Tienen estados en dependencia del tipo de semáforo
       
       - Rojo
-        
       - Amarillo
-        
       - Verde
-        
       - Doblar izquierda
         
     - Tiempo de duración de cada estado (en las ave. pricipales el estado rojo es generalmente más corto que en otros lugares)
@@ -56,13 +53,11 @@ El mapa será modelado con un multigrafo dirigido, donde los nodos representará
     - Tipos
       
       - Máxima velocidad admitida
-        
       - Mínima velocidad admitida
-        
       - Mantener velocidad
         
 - Carriles
-  
+
   - Representados por las aristas del multigrafo dirigido
     
 
@@ -70,18 +65,12 @@ El mapa será modelado con un multigrafo dirigido, donde los nodos representará
 
 - Eventos climatológicos
   
-  - Lluvia
-    
-    - Ante
-      
-  - Neblina
-    
+  - Lluvia    
+  - Neblina  
   - Granizo?
     
 - Eventos viales
   
   - Accidentes viales
-    
   - Accidentes externos a la vía
-    
   - Cierre de carriles
