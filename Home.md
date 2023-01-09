@@ -27,14 +27,7 @@ El mapa será modelado con un multigrafo dirigido, donde los nodos representará
     
     - Todos los vehículos deben detenerse ante esta señal y continuar su marcha luego de un ciclo de la simulación. Se utiliza principalmente para modelar el tiempo que demora un auto en cruzar una calle que contenga dicha señal.
             
-### Simulación
-#### Agentes
-##### Car
-##### Piloto
-##### Cliente
-#### Generación de variables aleatorias
-##### Solicitud de viaje
-##### Distancia de viaje
+
 ### Inteligencia artificial
 #### A*
 #### Selección de cliente
